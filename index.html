@@ -21,11 +21,56 @@
   </header>
 
   <main class="flex-1 w-full max-w-6xl mx-auto px-4 py-8">
-    <!-- ISI-KONTEN -->
+        <!-- Hero -->
+    <section class="text-center py-10 md:py-16">
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900">Selamat Datang di LayoutKu</h1>
+      <p class="mt-4 max-w-2xl mx-auto text-base md:text-lg text-slate-600">
+        Contoh layout responsif dengan Tailwind CSS: header, konten, dan footer yang menyesuaikan ukuran layar.
+      </p>
+      <a href="#" class="inline-block mt-6 px-6 py-3 rounded-lg bg-indigo-600 text-white font-semibold hover:bg-indigo-700">
+        Mulai Sekarang
+      </a>
+    </section>
+
+    <!-- Kartu: 1 kolom (HP), 2 kolom (tablet), 3 kolom (laptop) -->
+    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="bg-white rounded-xl shadow p-6">
+        <h2 class="text-lg font-semibold text-indigo-600">Responsif</h2>
+        <p class="mt-2 text-slate-600">Tampilan menyesuaikan layar HP, tablet, hingga laptop.</p>
+      </article>
+      <article class="bg-white rounded-xl shadow p-6">
+        <h2 class="text-lg font-semibold text-indigo-600">Cepat</h2>
+        <p class="mt-2 text-slate-600">Cukup memakai utility class, tanpa menulis CSS panjang.</p>
+      </article>
+      <article class="bg-white rounded-xl shadow p-6 sm:col-span-2 lg:col-span-1">
+        <h2 class="text-lg font-semibold text-indigo-600">Rapi</h2>
+        <p class="mt-2 text-slate-600">Struktur jelas dan mudah dikembangkan bersama tim.</p>
+      </article>
+    </section>
   </main>
 
   <footer class="bg-slate-900 text-slate-300">
-    <!-- ISI-FOOTER -->
+        <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 gap-6 text-center md:grid-cols-3 md:text-left">
+      <div>
+        <h3 class="text-lg font-semibold text-white">LayoutKu</h3>
+        <p class="mt-2 text-sm">Latihan layout responsif dengan Tailwind CSS.</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-semibold text-white">Menu</h3>
+        <ul class="mt-2 space-y-1 text-sm">
+          <li><a href="#" class="hover:text-white">Beranda</a></li>
+          <li><a href="#" class="hover:text-white">Layanan</a></li>
+          <li><a href="#" class="hover:text-white">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-semibold text-white">Kontak</h3>
+        <p class="mt-2 text-sm">email@contoh.com</p>
+      </div>
+    </div>
+    <div class="border-t border-slate-700 py-4 text-center text-xs">
+      &copy; 2026 LayoutKu. Semua hak dilindungi.
+    </div>
   </footer>
 
 </body>
